@@ -36,6 +36,7 @@ Tests check the equivalence results from the authors and assess the correctness 
 ```
 src/clusterpca/   source code
 tests/            unit tests
+vignette/         project notebook
 ```
 
 ## References
